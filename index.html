@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><script>window.__SUPABASE_URL__="https://wmxnwapnfurwoalvkkwh.supabase.co";window.__SUPABASE_ANON_KEY__="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndteG53YXBuZnVyd29hbHZra3doIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU5MDgwODEsImV4cCI6MjA5MTQ4NDA4MX0.BNgF4LD35_Ooxtkv5Pok8ldrBeHPOCDauv-ZYG1v7_Q";</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dawn Brew</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="root">
+      <header class="hero" role="banner">
+        <h1>Dawn Brew</h1>
+        <p class="tagline">Hand-roasted coffee, crafted for the quiet moment before the day begins.</p>
+        <form id="signup-form" aria-labelledby="signup-heading">
+          <h2 id="signup-heading" class="visually-hidden">Join our launch list</h2>
+          <div class="form-group">
+            <label for="email" class="visually-hidden">Email address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+              aria-describedby="email-hint"
+            />
+            <button type="submit">Notify Me</button>
+          </div>
+          <div id="form-message" class="form-message" aria-live="polite"></div>
+          <p id="email-hint" class="form-hint">
+            Be the first to know when we open our doors in Karnal this Summer 2026.
+          </p>
+        </form>
+      </header>
+
+      <main>
+        <section class="content-section">
+          <article>
+            <h2>Origin</h2>
+            <p>
+              Our journey begins in the highlands of sustainable farms, where each bean is grown with care and harvested
+              at peak ripeness. We believe great coffee starts long before the roast — it begins in the soil, nurtured by
+              generations of farming wisdom.
+            </p>
+            <p>
+              Dawn Brew sources only single-origin beans, building direct relationships with growers to ensure ethical
+              practices and exceptional quality.
+            </p>
+          </article>
+        </section>
+
+        <section class="content-section">
+          <article>
+            <h2>The Craft of Brewing</h2>
+            <p>
+              Roasting is not a process — it’s a ritual. Every batch is hand-monitored, adjusting time and temperature to
+              bring out the unique character of each bean. We favor small batches, slow roasts, and full attention.
+            </p>
+            <p>
+              Whether you prefer a bright pour-over or a rich espresso, our method is guided by one principle: honor the
+              bean, and the flavor will follow.
+            </p>
+          </article>
+        </section>
+
+        <section class="content-section">
+          <article>
+            <h2>Coming to Karnal</h2>
+            <p>
+              This summer, Dawn Brew opens its first café in the heart of Karnal — a space designed for stillness, for
+              connection, for the first sip of the day.
+            </p>
+            <p>
+              Located just off the central market, our shop will feature an open roastery, tasting bar, and quiet corner
+              for reading or reflection. We can’t wait to welcome you.
+            </p>
+            <p class="launch-date"><strong>Opening: Summer 2026</strong></p>
+          </article>
+        </section>
+      </main>
+
+      <footer role="contentinfo">
+        <p>
+          &copy; <span id="current-year">2025</span> Dawn Brew. All rights reserved.
+        </p>
+        <div class="social-links">
+          <a
+            href="https://instagram.com/dawnbrew"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Follow us on Instagram"
+          >
+            Instagram
+          </a>
+          <a
+            href="https://twitter.com/dawnbrew"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Follow us on Twitter"
+          >
+            Twitter
+          </a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
